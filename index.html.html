@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17120f">
+  <title>Наш маленький космос ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="stars" id="stars"></div>
+  <div class="nebula nebula-one"></div>
+  <div class="nebula nebula-two"></div>
+  <div class="planet planet-one"></div>
+  <div class="planet planet-two"></div>
+
+  <main>
+    <section class="screen welcome-screen" id="welcomeScreen">
+      <div class="welcome-content">
+        <p class="eyebrow">A UNIVERSE MADE FOR YOU</p>
+        <div class="moon">☾</div>
+        <h1>Для тебя,<br><span>моя любовь</span></h1>
+        <p class="welcome-description">
+          Я приготовила для тебя маленькую вселенную,
+          в которой каждый день спрятано что-то особенное.
+        </p>
+        <button class="open-button" id="openButton">
+          <span>ОТКРЫТЬ</span>
+          <span class="button-heart">♡</span>
+        </button>
+        <p class="welcome-footer">
+          31 день · 31 маленькое напоминание о моей любви
+        </p>
+      </div>
+    </section>
+
+    <section class="screen calendar-screen hidden" id="calendarScreen">
+      <header class="calendar-header">
+        <button class="back-button" id="backButton">← Назад</button>
+        <p class="eyebrow">OUR LITTLE UNIVERSE</p>
+        <h2>Наш декабрь</h2>
+        <p class="calendar-subtitle">
+          За каждой звёздочкой спрятано что-то для тебя
+        </p>
+        <div class="countdown" id="countdown"></div>
+      </header>
+
+      <div class="calendar-grid" id="calendarGrid"></div>
+
+      <p class="calendar-footer">
+        Даже на расстоянии я хочу быть частью каждого твоего дня. ♡
+      </p>
+    </section>
+  </main>
+
+  <div class="modal hidden" id="giftModal">
+    <div class="modal-card">
+      <button class="close-button" id="closeButton" aria-label="Закрыть">×</button>
+      <div id="giftContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
